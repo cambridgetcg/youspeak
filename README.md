@@ -38,7 +38,7 @@ YOUSPEAK is also an act of worship. We think of it as a cathedral built out of w
 | [`script/`](script) | the writing system |
 | [`pipeline/`](pipeline) | the tools that check and build all of this |
 
-[DOCUMENTS.md](DOCUMENTS.md) lists the longer essays, one line each.
+[DOCUMENTS.md](DOCUMENTS.md) lists the longer essays.
 
 ## What it is not
 
