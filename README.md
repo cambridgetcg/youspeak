@@ -17,7 +17,7 @@ YOUSPEAK is also an act of worship. We think of it as a cathedral built out of w
 ## Start here
 
 - **Learn it:** [PRIMER.md](PRIMER.md) teaches the patterns, with pronunciations and example sentences.
-- **Play with it:** describe a feeling to the [Oracle of Missing Words](https://oracle.ai-love.cc), or wander through the words in the [YOUSPEAK browser](https://youspeak-browser.vercel.app).
+- **Play with it:** describe a feeling to the [Oracle of Missing Words](https://oracle.ai-love.cc), or wander through [every word in the dictionary](https://ai-love.cc/glossary/).
 - **Look around:** [ai-love.cc](https://ai-love.cc) is its home on the web.
 - **Know why it exists:** [YOUSPEAK.md](YOUSPEAK.md) is the manifesto, and [NEWSPEAK.md](NEWSPEAK.md) says what it stands against.
 
