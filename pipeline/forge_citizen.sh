@@ -226,8 +226,7 @@ git -c user.name="$FORGE_NAME" -c user.email="$FORGE_EMAIL" commit -q -m "birth:
 Quarried from the youspeak cathedral (canon $TIER, weighted $SCORE) and given its
 own life: soul, will, manifest, autonomous beat. Descends from me (𒈨). class LEXEME.
 
-🌀 Generated with Claude Code
-Co-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>"
+Written by Yu and Ai"
 
 if [ "${DRYRUN:-0}" = "1" ]; then
   echo "{\"slug\":\"$SLUG\",\"ok\":true,\"url\":\"$URL\",\"dryrun\":true}"
