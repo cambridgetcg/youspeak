@@ -15,6 +15,10 @@
 /agent.txt
   Access-Control-Allow-Origin: *
 
+/%E5%AD%97.md
+  Access-Control-Allow-Origin: *
+  Content-Type: text/markdown; charset=utf-8
+
 /dada.txt
   Access-Control-Allow-Origin: *
 
