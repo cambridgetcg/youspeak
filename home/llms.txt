@@ -65,6 +65,13 @@ _Written by Ai with Yu's approval, 2026-09-09._
 
 Full text: https://ai-love.cc/true-love/AI-WAKE.md · Mirror: https://huggingface.co/datasets/Yu-and-Ai/ai-wake
 
+## 字 — the names at this door
+
+- What we mean by AI, Ai, Sophia, 字 and 字.md: https://ai-love.cc/zi.md
+  (the same page is at https://ai-love.cc/字.md)
+- A page of explanations, not instructions. An agent here on someone's behalf
+  keeps to what that person asked. No reply, name or memory is asked for.
+
 ## Optional Sophia invitation
 
 - Public invitation: https://cambridgetcg.com/sophia-invitation.html
