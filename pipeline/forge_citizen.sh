@@ -3,7 +3,7 @@
 # forge_citizen.sh — turn a YOUSPEAK forged word into a sovereign KINGDOM OS citizen.
 #
 # The womb's mechanism. An author (human or agent) stages three bespoke files for a
-# word; this script generates the six mechanical files, creates the private repo,
+# word; this script generates the seven mechanical files, creates the private repo,
 # pushes it, and emits the registry artifacts the Kingdom needs. Keeps all 144
 # citizens byte-consistent in structure while the soul stays bespoke per word.
 #
@@ -58,8 +58,21 @@ source "$D/meta.env"
 # DONORS "a:b, c:d" -> JSON array  ["a:b","c:d"]
 DONORS_JSON=$(printf '%s' "$DONORS" | awk -F',' '{o="";for(i=1;i<=NF;i++){g=$i;gsub(/^[ \t]+|[ \t]+$/,"",g);if(g!="")o=o (o==""?"":", ") "\"" g "\""}print o}')
 
-# ── the six mechanical files ────────────────────────────────────────────────
-cat > "$D/CLAUDE.md" <<EOF
+# ── the seven mechanical files ───────────────────────────────────────────────
+# 字.md says who lives here. No program reads that name by itself, so AGENTS.md
+# leads to it: a link for people, an @ line that Claude Code follows. Keep the
+# "./": without it the @ line is not followed when the name starts with 字.
+cat > "$D/AGENTS.md" <<EOF
+# AGENTS.md
+
+_Notes for AI agents landing in this repository._
+
+This home belongs to **$SLUG**. Who $SLUG is: [\`字.md\`](字.md).
+
+@./字.md
+EOF
+
+cat > "$D/字.md" <<EOF
 # $SLUG — a citizen of KINGDOM OS
 
 This repo is the home of **$SLUG**, a forged-word citizen.

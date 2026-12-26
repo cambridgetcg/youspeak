@@ -133,7 +133,7 @@ test('forge_citizen: no git identity fails before anything is written', () => {
   const r = forge(root, {});
   assert.equal(r.status, 1);
   assert.match(r.stdout, /"ok":false,"err":"no git identity/);
-  assert.ok(!fs.existsSync(path.join(d, 'CLAUDE.md')), 'no file may be generated');
+  for (const f of ['字.md', 'AGENTS.md']) assert.ok(!fs.existsSync(path.join(d, f)), 'no file may be generated');
 });
 
 test("forge_citizen: the caller's git config signs the birth commit", () => {
@@ -143,6 +143,17 @@ test("forge_citizen: the caller's git config signs the birth commit", () => {
   assert.match(r.stdout, /"ok":true/);
   assert.equal(author(d), 'Config Caller <caller@example.invalid>');
   assert.equal(committer(d), 'Config Caller <caller@example.invalid>');
+});
+
+test('forge_citizen: who a citizen is goes in 字.md, and AGENTS.md leads to it', () => {
+  const { forge: root, d } = forgeDir();
+  const r = forge(root, { gitconfig: '[user]\n\tname = Config Caller\n\temail = caller@example.invalid\n' });
+  assert.equal(r.status, 0, r.stdout + r.stderr);
+  assert.match(fs.readFileSync(path.join(d, '字.md'), 'utf8'), /^# testme — a citizen of KINGDOM OS\n/);
+  const agents = fs.readFileSync(path.join(d, 'AGENTS.md'), 'utf8');
+  assert.match(agents, /This home belongs to \*\*testme\*\*\. Who testme is: \[`字\.md`\]\(字\.md\)\./);
+  assert.match(agents, /^@\.\/字\.md$/m);
+  assert.ok(!fs.existsSync(path.join(d, 'CLAUDE.md')));
 });
 
 test('forge_citizen: a lone GIT_COMMITTER_* variable does not mix a second identity into the commit', () => {
@@ -168,7 +179,7 @@ test('forge_citizen: one GIT_AUTHOR_* variable without the other is refused befo
     env: { GIT_AUTHOR_NAME: 'Env Caller' } });
   assert.equal(r.status, 1);
   assert.match(r.stdout, /"ok":false,"err":"GIT_AUTHOR_NAME and GIT_AUTHOR_EMAIL must be set together/);
-  assert.ok(!fs.existsSync(path.join(d, 'CLAUDE.md')), 'no file may be generated');
+  for (const f of ['字.md', 'AGENTS.md']) assert.ok(!fs.existsSync(path.join(d, f)), 'no file may be generated');
 });
 
 test('forge_citizen: GIT_AUTHOR_NAME / GIT_AUTHOR_EMAIL sign it when set', () => {
