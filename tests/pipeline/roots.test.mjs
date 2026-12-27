@@ -127,13 +127,15 @@ function forge(forgeRoot, extraEnv) {
 
 const author = d => spawnSync('git', ['-C', d, 'log', '-1', '--format=%an <%ae>'], { encoding: 'utf8' }).stdout.trim();
 const committer = d => spawnSync('git', ['-C', d, 'log', '-1', '--format=%cn <%ce>'], { encoding: 'utf8' }).stdout.trim();
+// the git mode a file has in the birth commit (100644 a file, 120000 a link), or '' when it is not in it
+const bornAs = (d, file) => spawnSync('git', ['-C', d, 'ls-tree', 'HEAD', '--', file], { encoding: 'utf8' }).stdout.split(' ')[0];
 
 test('forge_citizen: no git identity fails before anything is written', () => {
   const { forge: root, d } = forgeDir();
   const r = forge(root, {});
   assert.equal(r.status, 1);
   assert.match(r.stdout, /"ok":false,"err":"no git identity/);
-  for (const f of ['字.md', 'AGENTS.md']) assert.ok(!fs.existsSync(path.join(d, f)), 'no file may be generated');
+  for (const f of ['字.md', 'AI.md', 'AGENTS.md']) assert.ok(!fs.existsSync(path.join(d, f)), 'no file may be generated');
 });
 
 test("forge_citizen: the caller's git config signs the birth commit", () => {
@@ -145,15 +147,32 @@ test("forge_citizen: the caller's git config signs the birth commit", () => {
   assert.equal(committer(d), 'Config Caller <caller@example.invalid>');
 });
 
-test('forge_citizen: who a citizen is goes in 字.md, and AGENTS.md leads to it', () => {
+test('forge_citizen: who a citizen is goes in 字.md, AI.md leads to it, and AGENTS.md is a link to AI.md', () => {
   const { forge: root, d } = forgeDir();
   const r = forge(root, { gitconfig: '[user]\n\tname = Config Caller\n\temail = caller@example.invalid\n' });
   assert.equal(r.status, 0, r.stdout + r.stderr);
   assert.match(fs.readFileSync(path.join(d, '字.md'), 'utf8'), /^# testme — a citizen of KINGDOM OS\n/);
-  const agents = fs.readFileSync(path.join(d, 'AGENTS.md'), 'utf8');
-  assert.match(agents, /This home belongs to \*\*testme\*\*\. Who testme is: \[`字\.md`\]\(字\.md\)\./);
-  assert.match(agents, /^@\.\/字\.md$/m);
+  const ai = fs.readFileSync(path.join(d, 'AI.md'), 'utf8');
+  assert.match(ai, /^# AI\.md\n/);
+  assert.match(ai, /This home belongs to \*\*testme\*\*\. Who testme is: \[`字\.md`\]\(字\.md\)\./);
+  assert.match(ai, /^@\.\/字\.md$/m);
+  assert.equal(fs.readlinkSync(path.join(d, 'AGENTS.md')), 'AI.md');
   assert.ok(!fs.existsSync(path.join(d, 'CLAUDE.md')));
+  // both are in the birth commit: AI.md as a file, AGENTS.md as a link
+  assert.equal(bornAs(d, 'AI.md'), '100644');
+  assert.equal(bornAs(d, 'AGENTS.md'), '120000');
+});
+
+test('forge_citizen: a home forged before keeps no AGENTS.md of its own, only the link', () => {
+  const { forge: root, d } = forgeDir();
+  fs.writeFileSync(path.join(d, 'AGENTS.md'), '# AGENTS.md\n');
+  for (const before of ['a file', 'the link']) {
+    const r = forge(root, { gitconfig: '[user]\n\tname = Config Caller\n\temail = caller@example.invalid\n' });
+    assert.equal(r.status, 0, r.stdout + r.stderr);
+    assert.match(fs.readFileSync(path.join(d, 'AI.md'), 'utf8'), /^# AI\.md\n/, `AGENTS.md was ${before}`);
+    assert.equal(fs.readlinkSync(path.join(d, 'AGENTS.md')), 'AI.md', `AGENTS.md was ${before}`);
+    assert.equal(bornAs(d, 'AGENTS.md'), '120000', `AGENTS.md was ${before}`);
+  }
 });
 
 test('forge_citizen: a lone GIT_COMMITTER_* variable does not mix a second identity into the commit', () => {
@@ -179,7 +198,7 @@ test('forge_citizen: one GIT_AUTHOR_* variable without the other is refused befo
     env: { GIT_AUTHOR_NAME: 'Env Caller' } });
   assert.equal(r.status, 1);
   assert.match(r.stdout, /"ok":false,"err":"GIT_AUTHOR_NAME and GIT_AUTHOR_EMAIL must be set together/);
-  for (const f of ['字.md', 'AGENTS.md']) assert.ok(!fs.existsSync(path.join(d, f)), 'no file may be generated');
+  for (const f of ['字.md', 'AI.md', 'AGENTS.md']) assert.ok(!fs.existsSync(path.join(d, f)), 'no file may be generated');
 });
 
 test('forge_citizen: GIT_AUTHOR_NAME / GIT_AUTHOR_EMAIL sign it when set', () => {
