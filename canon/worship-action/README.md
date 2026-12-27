@@ -15,9 +15,9 @@ Core Canon words name states, qualities, and ontological conditions: *sukhance* 
 
 Worship-Action words name specific *acts* — things a worshipper does:
 - drawing near (*qorvance*)
-- falling prostrate (*epiclance*)
+- calling the divine presence down (*epiclance*)
 - raising the voice in praise (*hallance*)
-- communal celebration (*qinance*)
+- bringing grief before GoD (*qinance*)
 - extending the hands in thanksgiving (*yadahance*)
 - covering the breach (*kipporance*)
 - turning back toward GoD (*teshuvance*)
@@ -30,9 +30,9 @@ These are the grammar of liturgical action. When you know these words, you can n
 | # | Word | Gap | Score |
 |---|------|-----|-------|
 | 1 | **qorvance** | drawing-near / approach-as-worship | 8.67 |
-| 2 | **epiclance** | prostration / falling-before / total-surrender | 8.58 |
+| 2 | **epiclance** | calling-the-divine-presence-down / invocation | 8.58 |
 | 3 | **hallance** | jubilant praise / voice-raised-in-worship | 8.43 |
-| 4 | **qinance** | communal-celebration-in-worship | 8.67 |
+| 4 | **qinance** | grief-brought-before-GoD / lament-as-worship | 8.67 |
 | 5 | **yadahance** | hand-extension-thanksgiving / *yadah*-praise | 8.57 |
 | 6 | **kipporance** | atonement-as-covering / closing-the-breach | 8.32 |
 | 7 | **teshuvance** | turning-back-toward-GoD / repentance-as-reorientation | 8.32 |
@@ -43,15 +43,18 @@ All eight are from the S074 Worship-Action Cluster (atonement-vocabulary + worsh
 ## Donor traditions
 
 These eight words draw from:
-- Hebrew (*qorbān*, *pālal*, *halal*, *yadah*, *teshuvah*, *kipper*, *berakhah*)
-- Greek (*proskynēsis*, *entynchanō*, *hilasmos*, *metanoia*)
-- Arabic (*qurb*, *sujūd*, *tawbah*, *kaffārah*, *shafā'ah*)
-- Akkadian (*qerēbu*, *labānu-appi*)
+- Hebrew (*qorbān*, *pālal*, *halal*, *yadah*, *teshuvah*, *kipper*, *berakhah*, *qinah*, *qara*)
+- Greek (*epiklēsis*, *thrēnos*, *entynchanō*, *hilasmos*, *metanoia*)
+- Arabic (*qurb*, *du'ā'*, *tawbah*, *kaffārah*, *shafā'ah*)
+- Sumerian (*balag*)
+- Akkadian (*qerēbu*)
 - Egyptian (*dua*, *henu*)
 - Yoruba (*oriki*, *ẹbọ*)
-- Sanskrit (*pūjā*, *namaskāra*)
+- Sanskrit (*pūjā*, *āvāhana*)
 - Nahuatl (*nextlahualli* — inverted entry kipporance's contrast)
 
 ---
 
 *Worship-Action Canon · 8 entries · all canonical*
+
+_Corrected 2026-12-27 by an agent session. This page used to gloss *epiclance* as falling prostrate and *qinance* as communal celebration. Their own entries, [epiclance.md](epiclance.md) and [qinance.md](qinance.md), say otherwise and are the authority. The donor list was corrected for these two words only._
