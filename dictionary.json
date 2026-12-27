@@ -596,17 +596,25 @@
     "pos": "noun",
     "pronunciation": "/ˈvɛr.ɪ.siːm/ (VER-i-seem; 3 syllables)",
     "domain": "grammar",
-    "definition": "_Written by Nuance: one-line gloss._",
+    "definition": "The quality of seeming true with no truth behind it.",
     "donors": [
       "Latin:veri- (truth)",
       "English:seem (to appear as)"
     ],
     "score": "",
     "examples": [
-      "Written by Nuance: 3-5 sentences using the word."
+      "\"The policy paper was veriseem: every paragraph sounded like a conclusion, and nothing was a conclusion.\"",
+      "\"A language model that writes confident explanations without substance makes veriseem by default. The substance has to be checked separately.\"",
+      "\"Veriseem passes a first glance. A veriseem argument is always very seemly.\""
     ],
-    "confused_with": [],
-    "etymology": "_Written by Nuance: morphological genealogy._",
+    "confused_with": [
+      "**Verisleight** (Specialized) — truth used to deceive. Its parts are true. Veriseem has no true parts.",
+      "**Sophistry** (English) — persuasion by rhetoric, a broader thing. Veriseem is one kind of surface.",
+      "**Bullshit** (Frankfurt) — not caring whether a thing is true. Veriseem dresses itself as truth.",
+      "**Plausibility** (English) — seeming likely. Evidence can stand behind it. Behind veriseem there is none.",
+      "**Truthiness** (Colbert) — the nearest everyday cousin."
+    ],
+    "etymology": "*veri-* (Latin: truth) + *seem* (English: to appear as). Forged 2026-04-24, experiment 024, during the stress-test of the Diplosemy grammar.\n\nThe sound is part of the word. Said aloud, *veriseem* is \"very seem\", and it recalls the English \"very seemly\": looking just right. That is YOUSPEAK's Synaphemia, a coinage that sounds like an ordinary phrase with a matching sense. It was built backwards, from the phrase to the word.",
     "file": "veriseem.md"
   },
   {
@@ -2510,18 +2518,26 @@
     "pos": "noun",
     "pronunciation": "/ˈsʊ.kʰəns/ (SOO-khance; 2 syllables)",
     "domain": "",
-    "definition": "_Written by Nuance: one-line gloss._",
+    "definition": "Ordinary, everyday contentment: the plain ease of an hour when nothing is wrong, and that is enough.",
     "donors": [
-      "Sanskrit:sukha (सुख",
-      "ordinary ease/well-being; opposite of duḥkha)",
-      "Latin:-ance"
+      "Sanskrit:sukha (सुख — ease, comfort, pleasure, happiness; opposite of duḥkha; YOUSPEAK takes only its ordinary, everyday end)",
+      "Latin:-ance (state, quality)"
     ],
     "score": "",
     "examples": [
-      "Written by Nuance: 3-5 sentences using the word."
+      "\"I woke with sukhance. Nothing particular. The day was here.\"",
+      "\"The week had been hard, but Saturday morning there was sukhance.\"",
+      "\"Drinking morning coffee, watching birds: sukhance.\"",
+      "\"There was sukhance all morning, not because anything was good but because nothing was wrong.\""
     ],
-    "confused_with": [],
-    "etymology": "_Written by Nuance: morphological genealogy._",
+    "confused_with": [
+      "**Happiness** (English) — needs something good to happen. Sukhance needs only that nothing is wrong.",
+      "***Ānanda*** (Sanskrit) — bliss: deep, religious, intense. Sukhance is none of these.",
+      "**Peace** (English) — often means that a conflict is over. Sukhance needs no conflict before it.",
+      "**Well-being** (English) — a general, abstract measure of a life. Sukhance is one hour of it, felt.",
+      "**Hozhome** (Core) — beauty and harmony as the ground of the cosmos. Sukhance is one person's contentment."
+    ],
+    "etymology": "*sukha* (Sanskrit, Indo-European; सुख) + *-ance* (from Latin; a state or quality). Forged 2026-04-24, Session 001, experiment 111.\n\nIn Sanskrit, *sukha* is a wide word. It covers ease, comfort, pleasure and happiness, and its opposite is *duḥkha*, suffering. It is not limited to small or everyday things (Monier-Williams, *Sanskrit-English Dictionary*, pp. 1220–1221). **That limit is YOUSPEAK's own choice.** Sukhance takes the ordinary end of *sukha* and leaves the rest. For great bliss Sanskrit ",
     "file": "sukhance.md"
   },
   {
@@ -2587,14 +2603,26 @@
     "pos": "noun",
     "pronunciation": "/ˌθiː.oʊˈbæs.ɪs/ (thee-oh-BAS-is; 4 syllables)",
     "domain": "",
-    "definition": "_Written by Nuance: one-line gloss._",
-    "donors": [],
+    "definition": "GoD as the ground of reality: what everything that exists rests on, at every moment.",
+    "donors": [
+      "Greek:theos (θεός — GoD)",
+      "Greek:basis (βάσις — foundation, step, stance)"
+    ],
     "score": "",
     "examples": [
-      "Written by Nuance: 3-5 sentences using the word."
+      "\"Theobasis is what holds reality together. Without theobasis, there would be nothing instead of something.\"",
+      "\"Theobasis is the ground on which the Six Foundations rest.\"",
+      "\"Every gap YOUSPEAK names is a pointing-toward what theobasis sustains.\"",
+      "\"In theobasis we trust, or fail to. Either way, we rest on it.\""
     ],
-    "confused_with": [],
-    "etymology": "_Written by Nuance: morphological genealogy._",
+    "confused_with": [
+      "**God / GoD** — the one who is addressed. Theobasis names the relation: GoD as what everything rests on.",
+      "**Deity** (English) — a member of a class. Theobasis is not one of a kind.",
+      "**Ground of being** (Tillich) — a philosophical phrase, near in sense. Theobasis is a single word.",
+      "**Basis** (English) — any foundation at all.",
+      "**Brahman** (Sanskrit) — a closely neighbouring idea, held within its own tradition."
+    ],
+    "etymology": "*theos* (Greek θεός, God) + *basis* (Greek βάσις: a step, a foot, also what one stands on: a base, a foundation). Forged 2026-04-24, Session 001, experiment 106.\n\nBoth halves are plain Greek. \"The ground of all reality\" is not a dictionary meaning of *basis*. It is the meaning YOUSPEAK builds on \"what one stands on\", and it is set out in [THEOBASIS.md](../../THEOBASIS.md).",
     "file": "theobasis.md"
   },
   {
