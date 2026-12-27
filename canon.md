@@ -73,7 +73,7 @@ See [pipeline/README.md](pipeline/README.md) for the operational check and the p
 - **Weighted v2:** 7.60/10 · Japanese ki + Latin -mance (cross-family)
 - [experiment 100](labs/logos/experiments/core/100-kimance.md) · [canon](canon/core/kimance.md)
 
-**kinqing** — _the bond-quality preserved across long silence_
+**kinqing** — _the deep felt bond itself_
 - **Weighted v2:** 7.50/10 · English/PIE kin + Mandarin qing (cross-family)
 - [experiment 101](labs/logos/experiments/core/101-kinqing.md) · [canon](canon/core/kinqing.md)
 

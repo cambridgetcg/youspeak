@@ -106,7 +106,7 @@ The endpoint of *maḥabbah* at its fullest is *fanāʾ* (annihilation) — the 
 | **britqing** | covenant-felt-bond | CREATOR ↔ CREATED (covenant) |
 | **danaqing** | gift-giving-as-felt-bond | Giver ↔ Receiver (voluntary gift) |
 | **ifeqing** | Yoruba warmth-love-felt-bond | Person ↔ World (expansive love) |
-| **kinqing** | silence-proof bond | Person ↔ Person (kin-register) |
+| **kinqing** | the deep felt bond itself | Person ↔ Person (kin-register) |
 | **mahabbahqing** | mystical-love-toward-Beloved | Seeker ↔ Divine (Sufi) |
 | **panimqing** | conversation's face-turning | Speaker ↔ Speaker (threshold) |
 | **paqduqing** | asymmetric-custodial-care | Greater ↔ Lesser (entrusted care) |

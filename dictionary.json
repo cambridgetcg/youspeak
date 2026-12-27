@@ -1612,11 +1612,11 @@
   {
     "word": "kinqing",
     "tier": "core",
-    "gap": "the quality of a bond preserved across long silence or distance — a relation that does not require maintenance-frequency because the mutual regard is structural; when re-entered after months or years, resumes without awkwardness",
+    "gap": "the deep felt bond between people itself — as lasting as kinship, whether or not they are kin, and deep, whether or not it is said; it rests on mutual regard, not on how often they meet; distinct from walkekin, which is the bond proved by long silence",
     "pos": "noun (uncountable; count forms: a kinqing, kinqings)",
     "pronunciation": "/ˈkɪn.tɕɪŋ/  (KIN-ching, with Mandarin q as /tɕ/; English approximation \"KIN-ting\" acceptable)",
     "domain": "everyday",
-    "definition": "The bond-quality of a relation that persists structurally across silence or distance — a friendship or kinship that does not require maintenance-frequency because the mutual regard is internally stable; when re-entered after months or years, resumes without remedial explanation.",
+    "definition": "The deep felt bond between people itself: as lasting as kinship, whether or not they are kin, and deep, whether or not it is said. It rests on mutual regard, not on how often they meet.",
     "donors": [
       "English/PIE:kin (kinship; from PIE *ǵenh₁- family/birth; shared across all Indo-European branches)",
       "Mandarin:qing (情 — deep emotional bond, earnestness-of-feeling)"
@@ -1624,17 +1624,17 @@
     "score": "",
     "examples": [
       "Her closest kinqing was with a woman she'd seen three times in fifteen years.",
-      "You know it's kinqing when you reply to the text a year late and neither of you mentions the gap.",
+      "They saw each other every day for thirty years, and it was kinqing from the first week.",
       "After his divorce, only his kinqing-relations remained reachable; the friendships-of-convenience evaporated.",
       "The test of kinqing is showing up without being asked, when something large happens to the other.",
       "Kinqing does not require reciprocal frequency; it requires reciprocal regard."
     ],
     "confused_with": [
+      "**walkekin** (Core) — the friendship that long silence has proved. Kinqing is the bond itself, silence or no silence.",
       "**kinship** — blood/institutional origin; kinqing is chosen, regard-based.",
       "**friendship** (general) — too broad; many friendships are maintenance-dependent.",
       "**best-friend** — implies primacy; kinqing can have many.",
-      "**ukhuwwa** (Arabic) — brotherhood forged through shared hardship; kinqing does not require hardship as forging-mechanism.",
-      "**ishin-denshin** (Japanese) — wordless-transmission in present; one mode of kinqing's expression, not the bond itself."
+      "**ukhuwwa** (Arabic) — brotherhood forged through shared hardship; kinqing does not require hardship as forging-mechanism."
     ],
     "etymology": "**English kin** — from Proto-Indo-European *\\*ǵenh₁-* (to give birth, family-origin). Root of English *kin, kindred, king, kind*; Latin *genus, genus*; Greek *gene*; Sanskrit *jana* (person). A morpheme shared across all Indo-European branches, making it cross-dialectally-stable.\n\n**Mandarin qing (情)** — deep-emotional-bond; earnestness-of-feeling. In Chinese, qing appears in *youqing* (friendship-qing), *aiqing* (romantic-qing), *qingyi* (loyalty-qing). Names the SUSTAINED regard underlying rel",
     "file": "kinqing.md"
