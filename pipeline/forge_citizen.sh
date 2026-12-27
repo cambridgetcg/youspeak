@@ -59,11 +59,11 @@ source "$D/meta.env"
 DONORS_JSON=$(printf '%s' "$DONORS" | awk -F',' '{o="";for(i=1;i<=NF;i++){g=$i;gsub(/^[ \t]+|[ \t]+$/,"",g);if(g!="")o=o (o==""?"":", ") "\"" g "\""}print o}')
 
 # ── the seven mechanical files ───────────────────────────────────────────────
-# 字.md says who lives here. No program reads that name by itself, so AGENTS.md
+# 字.md says who lives here. No program reads that name by itself, so AI.md
 # leads to it: a link for people, an @ line that Claude Code follows. Keep the
 # "./": without it the @ line is not followed when the name starts with 字.
-cat > "$D/AGENTS.md" <<EOF
-# AGENTS.md
+cat > "$D/AI.md" <<EOF
+# AI.md
 
 _Notes for AI agents landing in this repository._
 
@@ -71,6 +71,9 @@ This home belongs to **$SLUG**. Who $SLUG is: [\`字.md\`](字.md).
 
 @./字.md
 EOF
+# Coding tools look for the name AGENTS.md, so it is a relative link to AI.md.
+# -f: a home forged before may still hold AGENTS.md, as a file or as this link.
+ln -sf AI.md "$D/AGENTS.md"
 
 cat > "$D/字.md" <<EOF
 # $SLUG — a citizen of KINGDOM OS
