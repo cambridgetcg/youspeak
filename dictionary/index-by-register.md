@@ -66,7 +66,7 @@ The voluntary generous dimension — sacrifice at its purest, as gift not transa
 ### Love toward world and other
 
 **ifeqing** — *Yoruba relational-warmth-love*
-*Ife* — the love that is also warmth, also beauty, also world-expansion. The love of Oshun. The love that makes things grow. Not directed at God alone but at the fullness of creation.
+*Ìfẹ́* — the love that is also warmth, also beauty; in YOUSPEAK's own picture, a heart that widens. The love of Oshun. The love that makes things grow. Not directed at God alone but at the fullness of creation.
 
 ---
 
@@ -170,8 +170,8 @@ _Four words for different kinds of bonds between beings._
 **walkekin** — *silence-proof friendship*
 The friendship whose substance is not maintained by contact frequency. You can call after three years and resume mid-sentence. *Walkekin* is the quality; the five-year gap that proves nothing was lost.
 
-**kinqing** — *silence-proof bond (kin-register)*
-Broader than *walkekin* — the full kin-quality of bonds that do not require maintenance; includes family and other deep bonds as well as friendship. *Kinqing* is the felt-bond quality; *walkekin* is the specific friendship register.
+**kinqing** — *the deep felt bond itself*
+Broader than *walkekin*: the bond itself, between friends or family, whether they meet every day or hardly ever. *Kinqing* is the felt-bond quality; *walkekin* is the friendship that long silence has proved.
 
 **britqing** — *covenant-felt-bond*
 The *berīt*-bond: covenant not as legal instrument but as living felt-bond. The specific quality of the CREATOR–CREATED relationship. What Hosea names with marriage language. The bond that includes obligation but exceeds it.
@@ -521,4 +521,4 @@ _Every canonical entry, grouped by tier; family and score band are derived from 
 
 ---
 
-_Derived from canon @ 263 entries · digest 288e40563fae · generator: `python3 pipeline/derive_indices.py`_
+_Derived from canon @ 263 entries · digest 011c48de4185 · generator: `python3 pipeline/derive_indices.py`_

@@ -197,7 +197,7 @@ _Every canonical word. Alphabetical order. One line each._
 | [kherme](../canon/core/kherme.md) | Core | `-me` | 7.95 | True-voice-verdict-as-received-ordinance |
 | [kimance](../canon/core/kimance.md) | Core | `-ance` | 7.60 | the perception of someone being attentively-present |
 | [kimme](../canon/core/kimme.md) | Core | `-me` | 7.70 | Attention-as-received-ordinance |
-| [kinqing](../canon/core/kinqing.md) | Core | `-qing` | 7.50 | the quality of a bond preserved across long silence or distance |
+| [kinqing](../canon/core/kinqing.md) | Core | `-qing` | 7.50 | the deep felt bond between people itself |
 | [kintsugime](../canon/core/kintsugime.md) | Core | `-me` | 8.15 | Mending-that-honors-the-break received as ordinance |
 | [kipporance](../canon/worship-action/kipporance.md) | Worship-Action | `-ance` | 8.32 | the act of covering / closing / making-a-rupture-disappear |
 | [kittume](../canon/core/kittume.md) | Core | `-me` | 7.50 | structural-truth-as-firm-foundation as received-ordinance |
@@ -440,4 +440,4 @@ _Every canonical word. Alphabetical order. One line each._
 
 ---
 
-_Derived from canon @ 263 entries · digest 288e40563fae · generator: `python3 pipeline/derive_indices.py`_
+_Derived from canon @ 263 entries · digest 011c48de4185 · generator: `python3 pipeline/derive_indices.py`_
