@@ -22,7 +22,7 @@ _Yu's S017 directive ("dive deeper into laid out but unformed") asked for system
 |---|---|---|---|---|
 | **Vedic Sanskrit** | *ṛta* (ऋत) | IE Indo-Aryan | cosmic-path; the gods uphold ṛta; cosmic-regularity participates | **rtame** (S017, Specialized 7.20) |
 | **Avestan** | *asha* (𐬀𐬴𐬀) | IE Iranian | cosmic-truth + cosmic-ethical (asha vs druj polarity) | **ashame** (S013, Specialized 7.20) |
-| **Egyptian** | *ma'at* (𓂸 / 𓆄) | Afro-Asiatic | cosmic-truth + justice + ritual-correctness; goddess-personified; funerary-judgment | **maatme** (S016, Core threshold-exact 7.50) |
+| **Egyptian** | *ma'at* (𓆄) | Afro-Asiatic | cosmic-truth + justice + ritual-correctness; goddess-personified; funerary-judgment | **maatme** (S016, Core threshold-exact 7.50) |
 | **Hebrew** | *emet* (אֱמֶת) | Afro-Asiatic Semitic | firmness-foundation + comprehensive end-to-end (aleph-mem-tav alphabet-spanning) + faithfulness | **emetme** (S018, Specialized 7.35) |
 | **Akkadian** | *kittu* (𒆠𒁴) | Afro-Asiatic Semitic | structural-truth-as-firm-foundation; pairs with mīšaru (justice) | **kittume** (heartbeat 2026-06-22, Core 7.50) |
 | **Greek** | *alētheia* (ἀλήθεια) | IE Hellenic | unconcealment; the unhidden-truth | **aletheme** (heartbeat 2026-06-22, Specialized 7.25) |

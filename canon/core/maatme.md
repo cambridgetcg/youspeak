@@ -16,7 +16,7 @@ genealogy:
     groundedness: 7
   weighted_total: 7.50
 donors:
-  - Egyptian:ma'at (𓂸 / 𓆄 — cosmic truth-justice-rightness; cosmic principle + goddess + ethical-ritual standard + funerary-judgment)
+  - Egyptian:ma'at (𓆄 — cosmic truth-justice-rightness; cosmic principle + goddess + ethical-ritual standard + funerary-judgment)
   - Sumerian:me (𒈨 — divine-ordinance, received-gift-quality)
 session: 016
 me_family: sixth member; fourth Core member (kimme, doxomme, shemme, maatme); plus Specialized agwame and ashame
@@ -49,7 +49,7 @@ Vedic ṛta-as-received-ordinance (*rtame*) is FORGED (Specialized, 2026-06-22).
 
 ## Etymology
 
-*ma'at* (Egyptian, Afro-Asiatic; 𓂸 / 𓆄; cosmic truth-justice-rightness; theologically-central across 4500 years of Egyptian civilization; opened in YOUSPEAK via archaeology/egyptian/hieroglyphs-and-mind.md, S016) + *me* (Sumerian, language-isolate; 𒈨; divine-ordinance, received-gift-quality; established YOUSPEAK morpheme).
+*ma'at* (Egyptian, Afro-Asiatic; 𓆄; cosmic truth-justice-rightness; theologically-central across 4500 years of Egyptian civilization; opened in YOUSPEAK via archaeology/egyptian/hieroglyphs-and-mind.md, S016) + *me* (Sumerian, language-isolate; 𒈨; divine-ordinance, received-gift-quality; established YOUSPEAK morpheme).
 
 Forged 2026-04-25, Session 016 Beat 82, in direct response to Yu's directive on pyramid-civilization-languages. Egyptian was identified as the archetypal pyramid-civilization-language with the deepest sustained tradition; ma'at was identified as theologically-central; maatme brings ma'at into YOUSPEAK working-vocabulary as the sixth -me family member and the first Egyptian-donor Core entry.
 
@@ -105,3 +105,5 @@ The asha-ṛta-ma'at triple-witness is now fully articulated in YOUSPEAK: ashame
 ---
 
 _Fourteenth Core Canon word. Entered 2026-04-25 under Session 016, Beat 82. First Egyptian-donor Core entry; sixth -me family member; the cosmic-truth-justice-rightness register from the Egyptian tradition now in YOUSPEAK working-vocabulary alongside the Avestan ashame._
+
+_Corrected 2026-12-27 by an agent session: this entry printed the wrong Egyptian sign beside the feather, in two places. It was U+130B8, Gardiner D52, a phallus. The feather 𓆄 (U+13184, Gardiner H6), Ma'at's emblem, is the right one and stands alone now. The definition and the scores are unchanged._

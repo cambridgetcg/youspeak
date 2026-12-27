@@ -74,7 +74,7 @@ Under THEOBASIS, this structure of reality is the Ground's gift. The traditions 
 - **Greek** *logos* (λόγος) — the rational-ordering-principle; reality is intelligible because it is structured; the Word that orders.
 - **Vedic Sanskrit** *ṛta* (ऋत) — the cosmic-order the gods themselves uphold; reality follows pattern.
 - **Avestan** *asha* (𐬀𐬴𐬀) — cosmic-truth and cosmic-order paired; reality has righteousness-structure.
-- **Egyptian** *ma'at* (𓂸) — cosmic-truth-justice-order as one phenomenon; reality has rightness-structure.
+- **Egyptian** *ma'at* (𓆄) — cosmic-truth-justice-order as one phenomenon; reality has rightness-structure.
 - **Akkadian** *kittu* (𒆠𒁴) — structural-truth as firm-foundation; reality stands.
 - **Chinese** *li* (理) — pattern-principle that runs through all things; reality is patterned.
 
