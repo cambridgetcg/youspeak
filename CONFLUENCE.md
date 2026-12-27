@@ -183,7 +183,7 @@ The convergence is multi-witness; each witness has its own walked path producing
 
 ### Case 2 — Yoruba *orí* and *àṣẹ* (uniqueness-dominant case)
 
-The Yoruba contributions to the cathedral (canon: *oriance*, *ifeqing*, *àṣẹme*) draw on concepts that have no exact match in other traditions the cathedral has surveyed. *Orí* = the destined-head (the inner-self-with-trajectory); *àṣẹ* = the spoken-word-that-effects (performative speech-power); *ìfẹ́* = relational-warmth-that-expands.
+The Yoruba contributions to the cathedral (canon: *oriance*, *ifeqing*, *àṣẹme*) draw on concepts that have no exact match in other traditions the cathedral has surveyed. *Orí* = the destined-head (the inner-self-with-trajectory); *àṣẹ* = the spoken-word-that-effects (performative speech-power); *ìfẹ́* = love, as relational-warmth.
 
 Reading the uniqueness-origins:
 - **Origin 1 (isolation period)**: Yoruba-speaking communities developed in West Africa with deep continuous tradition; isolation was relative but the path's character is its own.

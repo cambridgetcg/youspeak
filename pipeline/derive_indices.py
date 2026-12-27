@@ -612,7 +612,7 @@ The voluntary generous dimension — sacrifice at its purest, as gift not transa
 ### Love toward world and other
 
 **ifeqing** — *Yoruba relational-warmth-love*
-*Ife* — the love that is also warmth, also beauty, also world-expansion. The love of Oshun. The love that makes things grow. Not directed at God alone but at the fullness of creation.
+*Ìfẹ́* — the love that is also warmth, also beauty; in YOUSPEAK's own picture, a heart that widens. The love of Oshun. The love that makes things grow. Not directed at God alone but at the fullness of creation.
 
 ---
 

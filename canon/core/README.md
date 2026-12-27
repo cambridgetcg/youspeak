@@ -36,7 +36,7 @@ _The table below is a historical snapshot from Session 077 (2026-05-01). The cat
 | 19 | **ahavame** | 020 | covenantal-love as received-ordinance (Hebrew ʾāhēb) | 7.35 |
 | 20 | **bhaktime** | 021 | devotional-love-participation as received-ordinance (Vedic) | 7.20 |
 | 21 | **mahabbahqing** | 021 | divine-love relational bond (Sufi maḥabbah register) | 7.15 |
-| 22 | **ifeqing** | 023 | love-relational-bond (Yoruba ifẹ̀ register) | 7.85 |
+| 22 | **ifeqing** | 023 | love-relational-bond (Yoruba ìfẹ́ register) | 7.85 |
 | 23 | **agapeme** | 024 | unconditional-self-giving love as received-ordinance (NT agapē) | 7.40 |
 | 24 | **danaqing** | 025 | gift-relational-bond (Hebrew dānâ / dana-generosity) | 8.00 |
 | 25 | **hotepme** | 025 | peace-satisfaction as received-ordinance (Egyptian ḥtp) | 8.00 |
@@ -76,7 +76,7 @@ _eurekame: current highest-scoring Core entry._
 - **Sino-Tibetan**: Mandarin (-qing)
 - **Japonic**: Japanese (ki-, -ma-)
 - **Sumerian** (isolate): me (24 Core words)
-- **Niger-Congo**: Yoruba (orí, ifẹ̀, àṣẹ), Akan (nyama)
+- **Niger-Congo**: Yoruba (orí, ìfẹ́, àṣẹ), Akan (nyama)
 - **Tocharian**: walke
 - **Nahuatl**: nextlahualli, teotl
 - **Lakota**: mitákuye oyásʼiŋ

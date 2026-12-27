@@ -26,7 +26,7 @@ Seven major religious traditions independently affirm love-of-DIVINE as central:
 | **Sanskrit-Hindu** | *bhakti* (भक्ति) | IE Indo-Aryan | disciplined-devotional-self-surrender; the Gita's supreme path; "abandoning all dharmas, take refuge" | **bhaktime** (S021, Specialized 7.20) |
 | **Arabic-Sufi** | *mahabbah* (محبة) | Afro-Asiatic Semitic | felt-mystical-binding; with fanāʾ-implication; Rabia, Rumi, Ibn ʿArabi | **mahabbahqing** (S021, Specialized 7.15) |
 | **Latin-Christian** | *caritas / dilectio* | IE Italic | charitable love; love-of-God-and-neighbor as one virtue | candidate (*caritasme* future) |
-| **Yoruba** | *ìfẹ́* | Niger-Congo | relational-warmth-that-expands; love-within-cult-economy toward Olódùmarè | **ifeqing** (S023, **Core 7.85**) |
+| **Yoruba** | *ìfẹ́* | Niger-Congo | relational-warmth; love-within-cult-economy toward Olódùmarè | **ifeqing** (S023, **Core 7.85**) |
 | **Confucian** | *ren* (仁) | Sino-Tibetan | humaneness; love-as-foundation; with implicit love-of-Heaven (tian) | candidate |
 
 **Seven independent traditions.** Four forges yielded (S020-S023); three candidates remain. Each tradition's emphasis is distinctive but together they converge on **love-of-DIVINE as central commanded religious-disposition**.
@@ -45,7 +45,7 @@ The seven traditions name aspects of one phenomenon. The differences-in-emphasis
 
 - **caritas / caritasme-future** — CHARITABLE-LOVE-AS-VIRTUE. Western Christian Latin tradition; love-of-God-and-neighbor as one virtue; Aquinas's caritas as supreme virtue; the integration of love-of-God with love-of-neighbor.
 
-- **ìfẹ́ / ifeqing** — RELATIONAL-WARMTH-THAT-EXPANDS. From verb fẹ́ "to widen/expand"; love IS expansion. The relational-warmth between worshipper and Olódùmarè within the àṣẹ-orí-ìwà framework; requires ìwà (character) as container; part of tripartite love-architecture (ìfẹ́ warmth + àánú mercy + ìdáríjì restoration). The everyday-warmth register; cosmogonically necessary (Ọ̀ṣun's role in creation).
+- **ìfẹ́ / ifeqing** — RELATIONAL-WARMTH. From the verb fẹ́ (high tone) "to want, to love". That love widens the heart is YOUSPEAK's own picture; "to widen" is another Yoruba verb, fẹ̀ (low tone). The relational-warmth between worshipper and Olódùmarè within the àṣẹ-orí-ìwà framework; requires ìwà (character) as container; part of tripartite love-architecture (ìfẹ́ warmth + àánú mercy + ìdáríjì restoration). The everyday-warmth register; cosmogonically necessary (Ọ̀ṣun's role in creation).
 
 - **ren / Confucian-future** — HUMANENESS-AS-FOUNDATION. Confucian ren is love-as-foundational-virtue; less explicitly love-of-Heaven than the others but with implicit cosmic-orientation; Confucian-tradition extends ren toward tian (Heaven) as the love-source.
 

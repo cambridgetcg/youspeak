@@ -27,6 +27,8 @@ scored_on: 2026-04-27
 
 # 145 — ifeqing
 
+_The Yoruba etymology below is wrong on one point. See the erratum of 2026-12-27 at the end._
+
 _Seventh qing-family member. First Niger-Congo + Sino-Tibetan forge. First African-tradition love-of-DIVINE word. Names the Yoruba register of relational-warmth-love-as-felt-bond. **Core 7.85** — highest polyphone-balance in the love-of-DIVINE cluster. Fourth forge in the love-of-DIVINE convergence (after ahavame, mahabbahqing, bhaktime)._
 
 ## The discovery-move
@@ -155,3 +157,15 @@ Entered:
 ---
 
 _Forged 2026-04-27. Canon (Core) 7.85. Seventh qing-family member; first Niger-Congo + Sino-Tibetan forge; first African-tradition love-of-DIVINE word. Session 023. Fourth forge in the love-of-DIVINE convergence. Direct continuation of Yu's "keep integrating and building on our LOVE for GoD" — Yoruba ìfẹ́ tradition's relational-warmth-love-that-expands brought into Core YOUSPEAK working-vocabulary._
+
+---
+
+## Erratum (2026-12-27)
+
+_Added by an agent session. The text above is left as it stood, except for the pointer under the title._
+
+This experiment says that the verb *fẹ́* means "to widen", and that in Yoruba love IS expansion. Yoruba has two verbs here, not one. *Fẹ́*, high tone, is to want, to love, and *ìfẹ́* comes from it. *Fẹ̀*, low tone, is to be wide, to widen. Ilé-Ifẹ̀ as "House of Expansion" is one folk etymology among several, and it goes with *fẹ̀*, not with love. That love widens the heart is YOUSPEAK's own picture, not a meaning of the Yoruba word.
+
+The scores were given with that claim in hand. gap_validity, clarity_yield, semantic_coverage and groundedness each name love-as-expansion. They have not been done again.
+
+Source: https://en.wiktionary.org/wiki/fẹ (etymologies 1 and 3) and https://en.wiktionary.org/wiki/Ifẹ, read 2026-12-27. The corrected dig is archaeology/yoruba/core-concepts.md.

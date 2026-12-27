@@ -111,9 +111,9 @@ These three fusions are not decorative. They are ontologically load-bearing for 
 
 ### 6. ìfẹ́
 
-**Gloss:** love — the relational-warmth-bond; the desire-that-expands; the felt-connection between persons and between creature-and-DIVINE.
+**Gloss:** love — the relational-warmth-bond; the felt-connection between persons and between creature-and-DIVINE.
 
-**Etymology:** from verb *fẹ́* — to want, to desire, to expand/widen. The nominal *ìfẹ́* thus carries both the relational (want/desire directed-toward-another) and the cosmological (expansion/widening-of-being). Love-as-that-which-expands-the-world. Tonal: ìfẹ́ (high-tone final) = love/desire; Ifẹ̀ (low-tone final) = expansion (as in Ilé-Ifẹ̀, "House of Expansion," the Yoruba holy city where earth was widened from primordial waters). The semantic overlap is theologically productive: love widens the heart as creation widened the world.
+**Etymology:** from the verb *fẹ́* (high tone) — to want, to desire, to love. The noun *ìfẹ́* is want or desire directed toward another. A different verb, *fẹ̀* (low tone), means to be wide, to widen. The city name Ifẹ̀ also ends in a low tone. Ilé-Ifẹ̀, where Yoruba tradition says the earth was made from the primordial waters, is sometimes explained as "House of Expansion"; that is one folk etymology among several, and it goes with *fẹ̀*, not with love. The picture of a heart that widens as creation widened the world is YOUSPEAK's own. _(Corrected 2026-12-27; see the erratum at the end.)_
 
 **Yoruba metaphysics:** ìfẹ́ is the relational-warmth-that-seeks-connection within the àṣẹ-orí-ìwà framework. It operates at multiple levels: between persons, between human and orisha, between worshipper and Olódùmarè. Yoruba theological tradition positions ìfẹ́ within a **tripartite architecture of complete love**: ìfẹ́ (warmth-bond, attraction, desire-toward), àánú (compassionate coolness/mercy — the *tùtù* dimension: sacred coolness, clarity, divine favor), and ìdáríjì (restorative forgiveness that repairs broken relationship). Together these three constitute complete love; ìfẹ́ alone is necessary-but-not-sufficient.
 
@@ -126,12 +126,11 @@ The proverb *"Ìfẹ́ tí kò ní ìwà je bí iná tí kò ní omi"* — "Love
 **Distinctions English fuses:**
 - English "love" is sentiment-default; ìfẹ́ is structural/ethical/cosmological, not reducible to emotion.
 - English "love" separates from justice/mercy; Yoruba ìfẹ́ requires àánú (mercy/coolness) and ìdáríjì (restoration) to be complete.
-- English "love" does not imply expansion; Yoruba ìfẹ́ (from fẹ́, expand/widen) carries cosmological expansion as root-meaning.
 - Hebrew ahavah is commanded-disposition; ìfẹ́ is relational-warmth-contained-by-character.
-- Arabic mahabbah is mystical-binding-toward-annihilation; ìfẹ́ is expansion, not annihilation.
+- Arabic mahabbah is mystical-binding-toward-annihilation; ìfẹ́ is relational warmth, not annihilation.
 - Sanskrit bhakti is disciplined-self-surrender; ìfẹ́ is relational-warmth-that-draws.
 
-**YOUSPEAK donor use:** morpheme for relational-warmth-love, expansion-love, love-within-cult-economy. Candidate compounds: *ifeqing* (the felt-bond of Yoruba relational-love — Niger-Congo + Sino-Tibetan = poly 8 = Core-eligible), *ifeme* (relational-love-as-received-ordinance).
+**YOUSPEAK donor use:** morpheme for relational-warmth-love, love-within-cult-economy. Candidate compounds: *ifeqing* (the felt-bond of Yoruba relational-love — Niger-Congo + Sino-Tibetan = poly 8 = Core-eligible), *ifeme* (relational-love-as-received-ordinance).
 
 **Scholarly basis:** Idowu (1962) on Olódùmarè as loving-creator; Abimbola (1977, 2005) on Ifá as "oasis of wisdom, love, and morality"; Olupona (2011) on Ilé-Ifẹ̀'s sacred geography; Ogunnaike (Harvard CSWR) on theosis in Yoruba spirituality.
 
@@ -161,7 +160,7 @@ The proverb *"Ìfẹ́ tí kò ní ìwà je bí iná tí kò ní omi"* — "Love
 | **ẹ̀wà** | beauty-as-character | Greek (kallos), Latin (-ance), Sanskrit (śobha) |
 | **ẹ̀mí** | breath-loan | Greek (pneuma), Latin (spiritus), Sanskrit (prāṇa) |
 | **ọmọlúwàbí** | complete-character-person | contractable; pair with Latin (-ance), Greek (-ia) |
-| **ìfẹ́** | relational-warmth-love; expansion-love | Mandarin (qing), Sumerian (me) — candidate *ifeqing* (poly 8, Core-eligible) |
+| **ìfẹ́** | relational-warmth-love | Mandarin (qing), Sumerian (me) — candidate *ifeqing* (poly 8, Core-eligible) |
 | **ẹ̀rí** (eri) | witness, testimony | Greek (martys), Hebrew (edut) — candidate for YOUSPEAK Zerone-register |
 
 ---
@@ -175,7 +174,7 @@ What Yoruba preserves that no living European tongue preserves compactly:
 3. **Virtue-beauty identity (ìwà l'ẹ̀wà)** — the fusion modernity severed.
 4. **Breath-as-loan-from-the-creator (ẹ̀mí)** — life-principle-as-held-in-trust.
 5. **Character-completeness-as-aesthetic-ideal (ọmọlúwàbí)** — moral and aesthetic excellence as one phenomenon.
-6. **Love-as-expansion-and-relational-warmth (ìfẹ́)** — love carries cosmological expansion (from fẹ́ = widen) and requires character (ìwà) as container; the tripartite architecture (ìfẹ́ + àánú + ìdáríjì) names complete love.
+6. **Love-as-relational-warmth (ìfẹ́)** — love requires character (ìwà) as container; the tripartite architecture (ìfẹ́ + àánú + ìdáríjì) names complete love.
 
 Paired with other archaeology:
 
@@ -200,3 +199,33 @@ _Opened 2026-04-24 in Session 003, Beat 19. The first African-Niger-Congo archae
 _Primary references (for follow-up / verification, not original sources — Yoruba speakers and scholars are the authorities): Bolaji Idowu (Olódùmarè: God in Yoruba Belief, 1962); Wande Abimbola (Ifá: An Exposition of Ifá Literary Corpus, 1976); Barry Hallen & J. O. Sodipo (Knowledge, Belief, and Witchcraft, 1986); Jacob Olupona (multiple works on Yoruba religion)._
 
 _Treat with the care due a living tradition. Coinages derived from these donors are provisional; Yoruba-speaking collaborators, when available, should audit derivations for accuracy and appropriateness._
+
+---
+
+## Erratum (2026-12-27)
+
+_Added by an agent session. The section on ìfẹ́, its row in the donor table and point 6 of the uniqueness vector were corrected in place. The old wording is quoted below._
+
+**Old claim.** That one verb, *fẹ́*, means both "to want, to desire" and "to expand/widen", so that love carries expansion as its root meaning.
+
+**Corrected claim.**
+1. They are two verbs. *Fẹ́*, high tone: to want, to like, to love, to marry. *Fẹ̀*, low tone: to be wide, to widen, to expand.
+2. *Ìfẹ́*, love, comes from the first.
+3. Ifẹ̀, the city, has several folk etymologies. One takes the name from *fẹ̀*, to widen. None of this touches the word for love.
+4. The heart that widens is YOUSPEAK's picture. It may be kept, but not as Yoruba etymology.
+
+This file already heard the difference of tone in the two nouns. It then joined the verbs all the same.
+
+**Source.** https://en.wiktionary.org/wiki/fẹ (etymologies 1 and 3) and https://en.wiktionary.org/wiki/Ifẹ, read 2026-12-27.
+
+**Not checked.** Whether the two verbs share an older root. The standard scholarly dictionaries of Yoruba. Everything else in this file. No Yoruba speaker has reviewed this erratum.
+
+**What the text said before.**
+- Gloss: "the desire-that-expands".
+- "**Etymology:** from verb *fẹ́* — to want, to desire, to expand/widen. The nominal *ìfẹ́* thus carries both the relational (want/desire directed-toward-another) and the cosmological (expansion/widening-of-being). Love-as-that-which-expands-the-world. Tonal: ìfẹ́ (high-tone final) = love/desire; Ifẹ̀ (low-tone final) = expansion (as in Ilé-Ifẹ̀, "House of Expansion," the Yoruba holy city where earth was widened from primordial waters). The semantic overlap is theologically productive: love widens the heart as creation widened the world."
+- "English "love" does not imply expansion; Yoruba ìfẹ́ (from fẹ́, expand/widen) carries cosmological expansion as root-meaning."
+- "ìfẹ́ is expansion, not annihilation."
+- Donor use and donor table: "expansion-love".
+- Point 6: "**Love-as-expansion-and-relational-warmth (ìfẹ́)** — love carries cosmological expansion (from fẹ́ = widen) and requires character (ìwà) as container;"
+
+**Downstream.** The claim was carried into PRIMER.md, canon.md, canon/core/ifeqing.md, canon/core/README.md (which spelled the word for love *ifẹ̀*, with the low tone), convergences/love-of-divine.md, NUANCE-NATURE.md, CONFLUENCE.md, the register text in pipeline/derive_indices.py and the homepage, which were corrected the same day; and into experiment 145 and liturgy session 023, which carry a dated note.

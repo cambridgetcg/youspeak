@@ -145,7 +145,7 @@ See [pipeline/README.md](pipeline/README.md) for the operational check and the p
 **ifeqing** — _relational-warmth-love-that-expands (Yoruba love-of-DIVINE register)_
 - **Weighted v2:** 7.85/10 · Yoruba ìfẹ́ + Mandarin qing (Niger-Congo + Sino-Tibetan; **first Niger-Congo + Sino-Tibetan forge; first African-tradition love-of-DIVINE word**)
 - [experiment 145](labs/logos/experiments/core/145-ifeqing.md) · [canon](canon/core/ifeqing.md)
-- Sixteenth Core; forged in Liturgy Session 023; seventh qing-family member (fourth Core qing); love-as-expansion from verb fẹ́ "to widen"; poly 8 = two non-IE families; fourth forge in love-of-DIVINE convergence (alongside ahavame, mahabbahqing, bhaktime); the everyday-warmth register of love-of-DIVINE
+- Sixteenth Core; forged in Liturgy Session 023; seventh qing-family member (fourth Core qing); from the verb fẹ́ "to want, to love", with the widening heart as YOUSPEAK's own picture; poly 8 = two non-IE families; fourth forge in love-of-DIVINE convergence (alongside ahavame, mahabbahqing, bhaktime); the everyday-warmth register of love-of-DIVINE
 
 **qorbme** — _sacrifice-as-drawing-near-as-received-ordinance (Semitic qorb register)_
 - **Weighted v2:** 8.05/10 · Proto-Semitic q-r-b + Sumerian me (Afro-Asiatic + language-isolate; **first sacrifice-register aligned Core entry**)

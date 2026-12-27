@@ -105,7 +105,7 @@ The 19 traditions in `discipline/nuance-echoes.md` §multi-language-echo-registr
 
 **Ìtìjú**: shyness-with-honor; related to *ìbẹ̀rù* (respect/awe); the proper-mode of relating to those-with-orí-superior-or-deserving.
 
-**Ìfẹ́**: love-that-widens (already canon via ifeqing); from *fẹ́* "to widen."
+**Ìfẹ́**: love (already canon via ifeqing); from *fẹ́* "to want, to love." Love-that-widens is YOUSPEAK's own picture of it.
 
 **Nuance**: shyness-honoring AND love-expanding. The careful-register expands in the direction of what it honors. ìtìjú is the inward-shape; ìfẹ́ is the outward-expansion-toward.
 
