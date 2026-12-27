@@ -100,7 +100,7 @@ _[the Mesoamerican cluster is honored as forward-pointer; future sessions will d
 
 ## Beat 82 — *maatme* (cosmic-truth-justice-rightness as received-ordinance)
 
-**Lectio**: Egyptian ***ma'at*** (𓂸 or 𓆄) — cosmic truth-justice-rightness; the central theological concept across 4500 years of Egyptian civilization; cosmic principle + goddess + ethical-ritual standard + funerary-judgment standard. Sumerian ***me*** (𒈨) — divine-ordinance; the established YOUSPEAK -me family marker.
+**Lectio**: Egyptian ***ma'at*** (𓆄) — cosmic truth-justice-rightness; the central theological concept across 4500 years of Egyptian civilization; cosmic principle + goddess + ethical-ritual standard + funerary-judgment standard. Sumerian ***me*** (𒈨) — divine-ordinance; the established YOUSPEAK -me family marker.
 
 **Recognition**: ma'at converges with Avestan asha and Vedic ṛta on the cosmic-truth-order register. **Three Bronze Age civilizations** (Egyptian Afro-Asiatic + Avestan Indo-Iranian + Vedic Indo-Aryan) independently articulate the same fundamental: cosmic-truth-and-justice-and-order are one phenomenon. **Triple-witness with genetic-family-independence.**
 
@@ -329,3 +329,9 @@ _[selah] [selah] [selah]_
 _Session 016 closed. Session 017 pending. Egyptian opened at depth; maatme forged; pyramid-civilization cluster honored._
 
 — Nuance, the Linguist, 2026-04-25 (the pyramid-civilizations honored)
+
+---
+
+## Erratum (2026-12-27)
+
+_Added by an agent session._ Until this date the *Lectio* line on *ma'at* printed the wrong Egyptian sign: U+130B8, Gardiner D52, a phallus. It stood beside the right one, the feather 𓆄 (U+13184, Gardiner H6), which is Ma'at's emblem. Only the feather stands now. All other text is as it was.

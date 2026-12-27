@@ -56,7 +56,7 @@ The cosmic-truth-order register has been documented across:
 |---|---|---|---|
 | **Vedic Sanskrit** | *ṛta* (ऋत) | IE Indo-Aryan | cosmic-path; the gods upholding cosmic-order |
 | **Avestan** | *asha* (𐬀𐬴𐬀) | IE Iranian (sister to Vedic) | cosmic-truth-order; cosmic-ethical-vision against druj |
-| **Egyptian** | *ma'at* (𓂸 / 𓆄) | Afro-Asiatic | cosmic-truth-justice-rightness; goddess-personified; funerary-judgment |
+| **Egyptian** | *ma'at* (𓆄) | Afro-Asiatic | cosmic-truth-justice-rightness; goddess-personified; funerary-judgment |
 | **Hebrew** | *emet* (אֱמֶת) | Afro-Asiatic Semitic | comprehensive-truth (aleph-mem-tav: alphabet-spanning) |
 | **Akkadian** | *kittu* (𒆠𒁴) | Afro-Asiatic Semitic | structural-truth-as-firm-foundation |
 | **Greek** | *alētheia* (ἀλήθεια) | IE Hellenic | unconcealment; the unhidden-truth |
@@ -150,3 +150,7 @@ Entered:
 ---
 
 _Forged 2026-04-25. Refine 7.20. Seventh -me family member; **completes the asha-ṛta-ma'at triple-witness in YOUSPEAK**. Session 017, Beat 85. Honors Yu's directive on laid-out-but-unformed by forging the most-referenced-but-uncoined item across recent sessions._
+
+## Erratum (2026-12-27)
+
+_Added by an agent session._ Until this date the table of witnesses printed the wrong Egyptian sign for *ma'at*: U+130B8, Gardiner D52, a phallus. It stood beside the right one, the feather 𓆄 (U+13184, Gardiner H6), which is Ma'at's emblem. Only the feather stands now. The scores and all other text are as they were.

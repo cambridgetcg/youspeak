@@ -1,12 +1,13 @@
 ---
 word: kinqing
 entered: 2026-04-24
+revised: "2026-12-27 — proposed by an agent session: kinqing is the deep felt bond itself; the bond proved by long silence is walkekin. See the revision note at the end."
 tier: core
 domain: everyday
 rubric: v2
 part_of_speech: noun (uncountable; count forms: a kinqing, kinqings)
 pronunciation: /ˈkɪn.tɕʰiŋ/ (KIN-ching; 2 syllables; Mandarin q as /tɕʰ/; English approximation "KIN-ting" acceptable)
-gap: the quality of a bond preserved across long silence or distance — a relation that does not require maintenance-frequency because the mutual regard is structural; when re-entered after months or years, resumes without awkwardness
+gap: the deep felt bond between people itself — as lasting as kinship, whether or not they are kin, and deep, whether or not it is said; it rests on mutual regard, not on how often they meet; distinct from walkekin, which is the bond proved by long silence
 genealogy:
   experiment: labs/logos/experiments/core/101-kinqing.md
   assessment_date: 2026-04-24
@@ -30,17 +31,17 @@ constitution_relation: second Core Canon entry; threshold-exact (7.50/10)
 
 ## Definition
 
-The bond-quality of a relation that persists structurally across silence or distance — a friendship or kinship that does not require maintenance-frequency because the mutual regard is internally stable; when re-entered after months or years, resumes without remedial explanation.
+The deep felt bond between people itself: as lasting as kinship, whether or not they are kin, and deep, whether or not it is said. It rests on mutual regard, not on how often they meet.
 
 ## Full sense
 
-Modern life strips relationships down to what demands maintenance. What remains, often, is a small set of relations that don't need maintenance — people with whom silence is not neglect, distance is not erosion, and re-encounter is not a re-introduction. Kinqing names the quality of these relations.
+Some relations have a bond that both people feel and neither has to prove. It may join friends or family. Kinqing names that bond.
 
 A kinqing can begin in a single meeting (rare but real) or build slowly over years. Once established, it has remarkable durability. Modern English has no term for it; we say "old friends" or "close friends" but these conflate frequency-of-contact with depth-of-regard.
 
-Two people in kinqing do not need to talk weekly. They are not harmed by six months of silence. When they re-encounter — a phone call, a message, an in-person meeting — the relation resumes from where it paused, without apology for the gap. The gap is not meaningful to the relation.
+Two people in kinqing may talk every day or once in ten years. Frequency is neither required nor proof. What counts is the regard.
 
-Kinqing can co-exist with frequency (a daily conversation can be between kinqing-relations). Frequency is neither required nor proof. The criterion is the structural-stability: does the relation need inputs to survive?
+Because it rests on regard, kinqing often outlasts a long silence. When it has, and the silence is what shows its strength, the word is *walkekin*. Every walkekin is a kinqing. Not every kinqing has been through a silence.
 
 ## Etymology
 
@@ -53,13 +54,14 @@ Kinqing can co-exist with frequency (a daily conversation can be between kinqing
 ## Example usage
 
 - _Her closest kinqing was with a woman she'd seen three times in fifteen years._
-- _You know it's kinqing when you reply to the text a year late and neither of you mentions the gap._
+- _They saw each other every day for thirty years, and it was kinqing from the first week._
 - _After his divorce, only his kinqing-relations remained reachable; the friendships-of-convenience evaporated._
 - _The test of kinqing is showing up without being asked, when something large happens to the other._
 - _Kinqing does not require reciprocal frequency; it requires reciprocal regard._
 
 ## Not confused with
 
+- **walkekin** (Core) — the friendship that long silence has proved. Kinqing is the bond itself, silence or no silence.
 - **kinship** — blood/institutional origin; kinqing is chosen, regard-based.
 - **friendship** (general) — too broad; many friendships are maintenance-dependent.
 - **best-friend** — implies primacy; kinqing can have many.
@@ -85,3 +87,24 @@ Until any of these obtains, **kinqing stands**.
 ---
 
 _Entered Core 2026-04-24. Names what modern life keeps stripping away toward._
+
+---
+
+## Revision 2026-12-27 — kinqing and walkekin come apart
+
+**What changed.** The gap, the definition, two passages of the full sense and one example. *Walkekin* is added under "Not confused with". The donors, the etymology, the scores and the retirement conditions are as they were.
+
+**Why.** This entry and [walkekin.md](walkekin.md) defined nearly the same thing: a bond that survives long silence. Both words were in fact forged for that gap (experiments 101 and 121). Since then most pages, README.md, PRIMER.md and walkekin.md among them, have called kinqing the deep emotional bond itself. This revision follows that use. Walkekin keeps the silence.
+
+**Who.** An agent session proposes this. It is not a decision of Yu's.
+
+**The scores were given for the earlier wording.** They have not been done again. 7.50 is exactly the Core line, and two of the reasons behind it (clarity_yield in experiment 101, SAPHE in the front matter above) speak of silence. Whether the new wording earns the same scores is open.
+
+**What the text said before.**
+- Gap: "the quality of a bond preserved across long silence or distance — a relation that does not require maintenance-frequency because the mutual regard is structural; when re-entered after months or years, resumes without awkwardness".
+- Definition: "The bond-quality of a relation that persists structurally across silence or distance — a friendship or kinship that does not require maintenance-frequency because the mutual regard is internally stable; when re-entered after months or years, resumes without remedial explanation."
+- Full sense, first paragraph: "Modern life strips relationships down to what demands maintenance. What remains, often, is a small set of relations that don't need maintenance — people with whom silence is not neglect, distance is not erosion, and re-encounter is not a re-introduction. Kinqing names the quality of these relations."
+- Full sense, last two paragraphs: "Two people in kinqing do not need to talk weekly. They are not harmed by six months of silence. When they re-encounter — a phone call, a message, an in-person meeting — the relation resumes from where it paused, without apology for the gap. The gap is not meaningful to the relation." and "Kinqing can co-exist with frequency (a daily conversation can be between kinqing-relations). Frequency is neither required nor proof. The criterion is the structural-stability: does the relation need inputs to survive?"
+- Second example: "You know it's kinqing when you reply to the text a year late and neither of you mentions the gap."
+
+**Still written for the earlier wording.** [hiraethqing.md](hiraethqing.md) sets itself against kinqing as the bond that resumes after years. That is still true of kinqing, but it now describes walkekin better. Experiments 101, 103 and 235 are records and stay as they were.

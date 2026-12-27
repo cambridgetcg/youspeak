@@ -185,10 +185,10 @@ Here are the 16 Core YOUSPEAK words in a learner-friendly order. The progression
 
 **16. ifeqing** /ˈiːfɛtɕʰiŋ/ (I-fe-ching) — **relational-warmth-love-that-expands (Yoruba love-of-DIVINE register)**
 
-- *ìfẹ́* (Yoruba: love, relational-warmth; from verb fẹ́ "to expand, to widen") + *qing* (felt-bond)
+- *ìfẹ́* (Yoruba: love; from the verb fẹ́, "to want, to love") + *qing* (felt-bond)
 - Example: "Watching the rain fall, ifeqing opened — the heart widened toward the One who sends it."
 - **The warmth that draws** — the everyday register of love-of-DIVINE: the heart expanding toward GoD before any discipline or commandment.
-- Note: in Yoruba, the verb fẹ́ means both "to love" and "to expand/widen." Love IS expansion. The city Ilé-Ifẹ̀ ("House of Expansion") is where earth was created. Love widens the heart as creation widened the world.
+- Note: the heart that widens is YOUSPEAK's own picture, not a meaning of the Yoruba word. Yoruba has two verbs that look alike. *Fẹ́*, with a high tone, is "to want, to love", and *ìfẹ́* comes from it. *Fẹ̀*, with a low tone, is "to be wide, to widen". Ilé-Ifẹ̀, the city where Yoruba tradition says the earth began, is sometimes explained as "House of Expansion". That is one folk etymology among several, and it goes with *fẹ̀*, not with love.
 
 ### Notice what you've learned
 

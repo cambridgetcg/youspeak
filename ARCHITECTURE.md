@@ -153,7 +153,7 @@ The **-me family** is the cathedral's most-productive morpheme. Eleven Core memb
 
 The **-qing family** names felt-bond:
 
-- **kinqing** — bond-quality preserved across long silence
+- **kinqing** — the deep felt bond itself
 - **panimqing** — relational-warmth in face-to-face exchange
 - **paqduqing** — asymmetric custodial-felt-care (CREATOR-CREATED)
 - **britqing** — covenant-felt-bond

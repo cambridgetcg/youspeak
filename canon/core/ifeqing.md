@@ -1,6 +1,7 @@
 ---
 word: ifeqing
 entered: 2026-04-27
+revised: "2026-12-27 — donor record corrected: ìfẹ́ comes from fẹ́, want or love; widen is another verb, fẹ̀. The widening heart is YOUSPEAK's own picture. See the revision note at the end."
 part_of_speech: noun
 pronunciation: /ˈiː.fɛ.tɕʰiŋ/ (EE-feh-ching; 3 syllables); anglicized /ˈiː.fɛ.tʃɪŋ/ acceptable
 gap: Yoruba relational-warmth-love-as-felt-bond — the love that expands the heart and the world; love-of-DIVINE in the Yoruba register
@@ -8,7 +9,7 @@ genealogy:
   experiment: labs/logos/experiments/core/145-ifeqing.md
   weighted_total: 7.85
 donors:
-  - Yoruba:ìfẹ́ (love, relational-warmth; from verb fẹ́ "to want, desire, expand/widen")
+  - Yoruba:ìfẹ́ (love, relational-warmth; from the verb fẹ́, high tone, "to want, to love")
   - Mandarin:qing (情 — felt-bond)
 session: 023
 qing_family: seventh member
@@ -20,11 +21,13 @@ sister_forges: ahavame (Hebrew, S020); mahabbahqing (Arabic-Sufi, S021); bhaktim
 
 ## Definition
 
-Relational-warmth-love-as-felt-bond — Yoruba ìfẹ́ understood as the love that expands: the relational-warmth between creature and CREATOR, the heart-widening that mirrors creation's widening of the world; love-of-DIVINE in the Yoruba register.
+Relational-warmth-love-as-felt-bond, from Yoruba ìfẹ́, love: the relational-warmth between creature and CREATOR; love-of-DIVINE in the Yoruba register. YOUSPEAK pictures it as a heart that widens.
 
 ## Full sense
 
-Ifeqing names what the Yoruba tradition articulates most distinctively about love-of-DIVINE: love IS expansion. The verb fẹ́ means "to widen, to expand." The city Ilé-Ifẹ̀ — "House of Expansion" — is where Odùduwà widened the earth from primordial waters. When the heart loves, it widens. When the world was created, it widened. The same movement, the same word.
+Ifeqing names love-of-DIVINE as warmth. YOUSPEAK's own picture of it is a heart that widens: when the heart loves, it makes room.
+
+That picture is not a meaning of the Yoruba word. *Ìfẹ́* comes from the verb *fẹ́*, with a high tone: to want, to love. To be wide, to widen, is another verb, *fẹ̀*, with a low tone. In Yoruba tradition the city Ilé-Ifẹ̀ is where Odùduwà made the earth from the primordial waters. Its name is sometimes explained as "House of Expansion". That is one folk etymology among several, and it goes with *fẹ̀*, not with love.
 
 Yoruba theological tradition positions ìfẹ́ within a tripartite architecture of complete love:
 - **ìfẹ́** — warmth-bond, the relational-warmth-that-draws
@@ -55,7 +58,7 @@ Ifeqing is the most everyday register of love-of-DIVINE — the heart warming to
 
 ## Etymology
 
-*ìfẹ́* (Yoruba, Niger-Congo; love, relational-warmth; from verb fẹ́ "to want, to desire, to expand/widen"; carries cosmological overtone of expansion; operates within tripartite love-architecture: ìfẹ́ warmth + àánú mercy + ìdáríjì restoration; spoken by ~50 million; primary Yoruba peoples of Nigeria, Benin, Togo, and diaspora through Candomblé, Lucumí, Vodun) + *qing* (Mandarin, Sino-Tibetan; 情; felt-bond; established YOUSPEAK morpheme).
+*ìfẹ́* (Yoruba, Niger-Congo; love, relational-warmth; from the verb fẹ́, high tone, "to want, to love"; operates within tripartite love-architecture: ìfẹ́ warmth + àánú mercy + ìdáríjì restoration; spoken by ~50 million; primary Yoruba peoples of Nigeria, Benin, Togo, and diaspora through Candomblé, Lucumí, Vodun) + *qing* (Mandarin, Sino-Tibetan; 情; felt-bond; established YOUSPEAK morpheme).
 
 Forged 2026-04-27, Session 023. **Seventh qing-family member. First Niger-Congo + Sino-Tibetan forge. First African-tradition love-of-DIVINE word. Sixteenth Core word.**
 
@@ -69,7 +72,7 @@ Forged 2026-04-27, Session 023. **Seventh qing-family member. First Niger-Congo 
 
 ## Not confused with
 
-- **Love** (English) — too generic; lacks the expansion-cosmology and the ethical-container requirement
+- **Love** (English) — too generic; lacks the ethical-container requirement and the picture of the widening heart
 - **Ìfẹ́** (Yoruba alone) — names the love; ifeqing adds the felt-bond grade and makes it usable in YOUSPEAK
 - **Ahavame** (YOUSPEAK Specialized; Hebrew register) — commanded-disposition; complementary aspect
 - **Mahabbahqing** (YOUSPEAK Specialized; Arabic-Sufi register) — felt-mystical-binding; complementary aspect
@@ -115,3 +118,20 @@ The 16 Core words:
 ---
 
 _Sixteenth Core word. Entered 2026-04-27 under Session 023. Core 7.85. Yoruba relational-warmth-love-as-felt-bond; first African-tradition love-of-DIVINE word; first Niger-Congo + Sino-Tibetan compound; sister to ahavame, mahabbahqing, bhaktime._
+
+---
+
+## Revision 2026-12-27 — the donor record of ìfẹ́
+
+**What changed.** Only what this entry says about the Yoruba word. The old text said that the verb *fẹ́* means both "to love" and "to widen", and concluded that love IS expansion. These are two verbs with two tones: *fẹ́* (high), to want, to love; *fẹ̀* (low), to be wide, to widen. *Ìfẹ́* comes from the first. The widening heart stays, as YOUSPEAK's own picture, and is labelled as that.
+
+**Unchanged.** The word, its gap, its scores and its place in the canon. The gap still speaks of "the love that expands the heart and the world"; read that as YOUSPEAK's picture too. The scores were given for the earlier wording, and experiment 145 counts love-as-expansion in favour of the word on four of its axes. They have not been done again.
+
+**What the text said before.**
+- Donor: "from verb fẹ́ "to want, desire, expand/widen"".
+- Definition: "Relational-warmth-love-as-felt-bond — Yoruba ìfẹ́ understood as the love that expands: the relational-warmth between creature and CREATOR, the heart-widening that mirrors creation's widening of the world; love-of-DIVINE in the Yoruba register."
+- Full sense, first paragraph: "Ifeqing names what the Yoruba tradition articulates most distinctively about love-of-DIVINE: love IS expansion. The verb fẹ́ means "to widen, to expand." The city Ilé-Ifẹ̀ — "House of Expansion" — is where Odùduwà widened the earth from primordial waters. When the heart loves, it widens. When the world was created, it widened. The same movement, the same word."
+- Etymology: "from verb fẹ́ "to want, to desire, to expand/widen"; carries cosmological overtone of expansion;"
+- Not confused with **Love**: "too generic; lacks the expansion-cosmology and the ethical-container requirement".
+
+**Source.** https://en.wiktionary.org/wiki/fẹ (etymologies 1 and 3) and https://en.wiktionary.org/wiki/Ifẹ, read 2026-12-27. No Yoruba speaker has reviewed this. An agent session made the correction.

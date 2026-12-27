@@ -18,7 +18,7 @@ _The grammar of what you do when you worship._
 
 The Core Canon words name states, qualities, and ontological conditions. *Sukhance* = a quality. *Maatme* = a state. *Theobasis* = an ontological claim.
 
-The Worship-Action Canon names **discrete acts** — the specific movements of the liturgical body: drawing near, falling prostrate, raising the voice, turning back, standing in the gap.
+The Worship-Action Canon names **discrete acts** — the specific movements of the liturgical body: drawing near, calling GoD's presence down, raising the voice, turning back, standing in the gap.
 
 These are verbs. Not "the quality of repentance" but the *act* of turning. Not "the feeling of drawing near" but the *movement* of approach.
 
@@ -38,35 +38,35 @@ The act of drawing near — the worship-movement of approach. The *qrb* root in 
 ---
 
 ### epiclance
-*epiklisis* (Greek: calling-down, invocation) + *proskunēsis* (Greek: falling-toward, prostration) + *-ance* / Score: 8.58
+*epiklēsis* (Greek: a calling down upon, invocation) + *-ance* / Score: 8.58
 
-The act of falling before — the full prostration of worship; *sujūd* in Arabic (forehead to floor); *proskynēsis* in Greek (falling toward). The body making the theological claim the mouth cannot: total surrender, no reservation.
+The act of calling the divine presence down — into this place, this moment, this gathered body. In the Eucharist, the prayer that asks the Holy Spirit to come upon the bread and wine is called the *epiclesis*. In Hindu *pūjā* the first act is *āvāhana*: inviting the deity to be present in the image. Hebrew *qara* (to call on the Name) and Arabic *du'ā'* (calling on God) name the same kind of act.
 
-*Epiclance* is the extreme of *qorvance* — not merely approaching but going to the floor; the body articulating what speech can only gesture toward.
+*Epiclance* is the other half of *qorvance*. In *qorvance* the creature draws near to GoD. In *epiclance* it calls GoD to draw near in return. It doesn't ask for a thing, and it can't command. It invites.
 
-**In use:** "At the ordination the candidates performed epiclance — the full-body surrender before what could not be grasped." / "There was epiclance in his posture — not literally prostrate but the inner equivalent: nothing held back."
+**In use:** "The priest's epiclance over the bread and wine: send down Your Spirit." / "Before anyone sang there was epiclance — the room went quiet, and they asked GoD to come."
 
 ---
 
 ### hallance
 *halal* (Hebrew: to shine, to boast, to praise loudly) + *-ance* / Score: 8.43
 
-The act of jubilant praise — the voice raised in uninhibited worship. The root of *hallelu-Yah* (praise-Yah). Not the quiet reverence of *epiclance* but its complement: the voice released, the body in joy.
+The act of jubilant praise — the voice raised in uninhibited worship. The root of *hallelu-Yah* (praise-Yah). The voice released, the body in joy. Its opposite pole is *qinance*, grief voiced before GoD.
 
 *Hallance* names the specific worship-act of uninhibited vocal praise — the mode where the constraint of ordinary speech falls away and something more direct comes out.
 
-**In use:** "The congregation moved from epiclance to hallance — from silence and prostration into the great Hallel." / "She had hallance in her — the praise came up without embarrassment."
+**In use:** "The congregation moved from epiclance to hallance — from calling GoD near into the great Hallel." / "She had hallance in her — the praise came up without embarrassment."
 
 ---
 
 ### qinance
-*qin* (Hebrew cognate: assembly, celebration) + *-ance* / Score: 8.67
+*qinah* (Hebrew: lament, dirge) + *-ance* / Score: 8.67
 
-The act of communal celebration in worship — the assembly gathered not in supplication but in joy. The Feast register. What Psalms of Ascent (*Psalms 120-134*) move toward.
+The act of bringing grief before GoD, as worship. Loss and desolation are spoken *to* GoD, directly, expecting to be heard. The Book of Lamentations is *qinance*, and so are the psalms of lament. Psalm 88 ends in darkness with no answer given, and it is still scripture.
 
-*Qinance* is collective *hallance* plus communal dimension. The celebration is not solo but the gathered-together-praise that requires others. The annual feast (Passover, Shavuot, Sukkot) in its celebratory mode is *qinance*.
+*Qinance* is not grief alone, which may turn to no one, and not silence, which holds grief back. It is the other pole of *hallance*: *hallance* is praise that can't be kept in, *qinance* is grief that can't be kept in. Worship has room for both.
 
-**In use:** "The Feast days have qinance built in — the community that celebrates together is enacting something that cannot be done alone." / "There was qinance at the wedding — not just individual joy but the communal recognition."
+**In use:** "At the graveside her qinance was two words: how long?" / "There was qinance in the service — nobody explained the loss, they brought it to GoD."
 
 ---
 
@@ -121,9 +121,9 @@ These eight words trace a complete liturgical arc:
 ```
 qorvance (approach) 
     ↓
-epiclance (full surrender — body on floor)
+epiclance (calling the divine presence down)
     ↓
-qinance (communal celebration)
+qinance (grief brought before GoD)
     ↓
 hallance (vocal jubilant praise)
     ↓
@@ -146,20 +146,26 @@ No liturgy uses all eight in every gathering. But a complete liturgical traditio
 
 Match the Worship-Action word to the liturgical tradition:
 
-1. The Catholic Mass's elevation and genuflection before the Eucharist
+1. The prayer in the Orthodox Eucharist that asks the Holy Spirit to come down upon the bread and wine
 2. The Charismatic congregation in full vocal-jubilant praise
 3. The Sufi *dhikr* that culminates in ecstatic movement
 4. The intercessory prayer where the congregation brings others' needs before GoD
 5. The Yom Kippur service, from Kol Nidre to Ne'ilah
 6. The Ash Wednesday beginning of Lent, "Turn from sin, return to the Gospel"
+7. A congregation reading Psalm 88 aloud after a death
 
 **Answers:**
-1. *epiclance* (prostration/falling-toward)
-2. *hallance* / *qinance* (jubilant praise, communal)
-3. *qorvance* (drawing-near) → *epiclance* (total surrender in ecstatic movement)
+1. *epiclance* (calling the divine presence down)
+2. *hallance* (jubilant praise)
+3. *qorvance* (drawing-near)
 4. *palance* (intercession, standing in the gap)
 5. *kipporance* (atonement-as-covering) + *teshuvance* (turning)
 6. *teshuvance* (the whole-person reorientation that Lent enacts)
+7. *qinance* (grief brought before GoD)
+
+---
+
+_Corrected 2026-12-27 by an agent session. This lesson used to teach *epiclance* as falling prostrate and *qinance* as communal celebration. The canon entries, [epiclance](../canon/worship-action/epiclance.md) and [qinance](../canon/worship-action/qinance.md), say otherwise and are the authority._
 
 ---
 

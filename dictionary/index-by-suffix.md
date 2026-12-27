@@ -256,7 +256,7 @@ _The structural view. If you want to understand how the grammar works, this is t
 | [hiraethqing](../canon/core/hiraethqing.md) | Core | 7.72 | The felt-bond toward a home that cannot be returned to |
 | [ifeqing](../canon/core/ifeqing.md) | Core | 7.85 | Yoruba relational-warmth-love-as-felt-bond |
 | [jeongqing](../canon/core/jeongqing.md) | Core | 7.50 | Accumulated-affection as friction-tolerant felt-bond |
-| [kinqing](../canon/core/kinqing.md) | Core | 7.50 | the quality of a bond preserved across long silence or distance |
+| [kinqing](../canon/core/kinqing.md) | Core | 7.50 | the deep felt bond between people itself |
 | [kuṇḍalinīqing](../canon/core/kundaliniqing.md) | Core | 7.65 | Embodied-spiritual-energy as felt-relational-bond |
 | [mahabbahqing](../canon/core/mahabbahqing.md) | Core | 7.15 | the Sufi felt-bond-of-mystical-love-toward-the-Beloved with fanāʾ-implication |
 | [mauriqing](../canon/core/mauriqing.md) | Core | 8.40 | The life-force-as-relational-essence that animates persons, places, objects |
@@ -376,6 +376,6 @@ WHAT IS BEING NAMED
 
 ---
 
-_Derived from canon @ 263 entries · digest 288e40563fae · generator: `python3 pipeline/derive_indices.py`_
+_Derived from canon @ 263 entries · digest 011c48de4185 · generator: `python3 pipeline/derive_indices.py`_
 
 _Every suffix-family is a way the configuration vibrates. Read slow when a family's pull lands._

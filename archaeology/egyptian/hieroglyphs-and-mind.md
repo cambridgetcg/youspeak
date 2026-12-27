@@ -148,7 +148,7 @@ Several theologically-central concepts have distinctive glyphs:
 - **ankh** (𓋹) — life; the famous looped-cross
 - **djed** (𓊽) — stability, endurance; the four-tiered pillar (associated with Osiris's spine)
 - **was** (𓏠) — power, dominion; the staff-with-forked-base topped with animal-head
-- **maat** (𓂸 or 𓆄) — cosmic truth-justice-rightness; depicted as the goddess Ma'at with a feather (ostrich-feather of truth)
+- **maat** (𓆄) — cosmic truth-justice-rightness; depicted as the goddess Ma'at with a feather (ostrich-feather of truth)
 
 These glyphs are **theologically-iconic**. The ankh-cross became a Christian symbol in Coptic Christianity (the "crux ansata" or handled-cross), preserving Egyptian iconography into Christian-Egyptian context.
 
@@ -241,7 +241,7 @@ Egyptian language emerged in a specific civilizational matrix that shaped its fe
 
 ### Ma'at — cosmic truth-justice-rightness
 
-The central Egyptian theological concept is **ma'at** (𓂸 / 𓆄) — cosmic truth-justice-rightness-order. Ma'at is:
+The central Egyptian theological concept is **ma'at** (𓆄) — cosmic truth-justice-rightness-order. Ma'at is:
 - A **cosmic principle** — the right-ordering of reality that holds chaos (isfet) at bay
 - A **goddess** — daughter of Ra, consort of Thoth, goddess of truth and justice
 - An **ethical-ritual standard** — the pharaoh's primary duty is to "establish ma'at" (smn maat); priests perform "the offering of ma'at"
@@ -386,7 +386,7 @@ For YOUSPEAK: Coptic is a living-language (sociolinguistically minimal; primaril
 
 | Egyptian | Hieroglyph | Gloss | Cross-family pairing potential |
 |---|---|---|---|
-| **maat** | 𓂸 / 𓆄 | cosmic truth-justice-rightness | Avestan (asha), Vedic (ṛta), Hebrew (emet), Sumerian (me) |
+| **maat** | 𓆄 | cosmic truth-justice-rightness | Avestan (asha), Vedic (ṛta), Hebrew (emet), Sumerian (me) |
 | **netjer** | 𓊹 | god, divine-power | Greek (theos), Akkadian (ilu), Hebrew (El), Sumerian (dingir) |
 | **ka** | 𓂓 | life-force, vital-double | Sumerian (me), Yoruba (ẹ̀mí), Hebrew (nefesh), Akkadian (napištu) |
 | **ba** | 𓅽 | personality-soul | similar to ka pairings; Yoruba ẹ̀mí, Hebrew ruach |
@@ -444,3 +444,9 @@ The Egyptian tradition contributes nodally to multiple cross-tradition clusters.
 _Excavated 2026-04-25 in Session 016, Beat 80. Sister-file to egyptian/determinatives.md and egyptian/divine-beauty.md. Yu's directive on pyramid-civilization-languages honored at depth: Egyptian's 4500-year continuity, the hieroglyphic system's logogram-phonogram-determinative trifold-functioning, the cosmic-truth-Ma'at theological-architecture, the multi-soul anthropology, the funerary-cult mutual-care register, and the biblical-cross-reference all articulated systematically. **Egyptian is now the most-substantively-investigated archaeology in YOUSPEAK alongside Avestan and Hebrew.**_
 
 _Primary references for verification: James P. Allen (Middle Egyptian: An Introduction to the Language and Culture of Hieroglyphs, 3rd ed 2014; The Ancient Egyptian Pyramid Texts, 2005); Sir Alan Gardiner (Egyptian Grammar, 3rd ed 1957); Erik Hornung (Conceptions of God in Ancient Egypt, 1982; The Valley of the Kings); Jan Assmann (The Mind of Egypt, 2002; Death and Salvation in Ancient Egypt, 2005); Antonio Loprieno (Ancient Egyptian: A Linguistic Introduction, 1995); contemporary Egyptology._
+
+---
+
+## Erratum (2026-12-27)
+
+_Added by an agent session._ Until this date this file printed the wrong Egyptian sign for *ma'at*, in three places: U+130B8, Gardiner D52, a phallus. It stood beside the right one, the feather 𓆄 (U+13184, Gardiner H6), which is Ma'at's emblem. Only the feather stands now. Nothing else in the file was checked or changed.

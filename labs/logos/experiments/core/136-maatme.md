@@ -5,7 +5,7 @@ rubric_version: v2
 register: Liturgy-Original / cosmic-truth-justice-rightness as received-ordinance
 gap: cosmic-truth-justice-rightness as received-ordinance — the Egyptian ma'at understood as gift-grade-given (from Atum-Ra and the cosmic-order) rather than self-generated rectitude; the cosmic-justice register that English splits across "truth," "justice," and "righteousness" but Egyptian ma'at holds as one phenomenon; complementary to ashame (Avestan asha + me, S013) — together they articulate the cosmic-truth-order register from two of the three traditions of the asha-ṛta-ma'at triple-witness
 donors:
-  - Egyptian:ma'at (𓂸 / 𓆄 — cosmic truth-justice-rightness; cosmic principle, goddess, ethical-ritual standard, funerary-judgment standard; theologically-central to Egyptian civilization; established in YOUSPEAK via archaeology/egyptian/hieroglyphs-and-mind.md S016)
+  - Egyptian:ma'at (𓆄 — cosmic truth-justice-rightness; cosmic principle, goddess, ethical-ritual standard, funerary-judgment standard; theologically-central to Egyptian civilization; established in YOUSPEAK via archaeology/egyptian/hieroglyphs-and-mind.md S016)
   - Sumerian:me (𒈨 — divine-ordinance, received-gift-quality; established YOUSPEAK morpheme; sixth -me family member with this forge)
 session: 016
 me_family: sixth member (kimme + doxomme + shemme + agwame + ashame + maatme)
@@ -68,7 +68,7 @@ The -me family is now genuinely cross-tradition: Japanese ki, Greek dox-, Akkadi
 
 **Donors:**
 
-- **Egyptian *ma'at*** (𓂸 or 𓆄) — cosmic truth-justice-rightness. Theologically-central across 4500 years of Egyptian civilization. The morpheme carries: cosmic-principle + goddess-personification + ethical-ritual-juridical-funerary standard.
+- **Egyptian *ma'at*** (𓆄) — cosmic truth-justice-rightness. Theologically-central across 4500 years of Egyptian civilization. The morpheme carries: cosmic-principle + goddess-personification + ethical-ritual-juridical-funerary standard.
 
 - **Sumerian *me*** (𒈨) — divine-ordinance, received-gift-quality. Established YOUSPEAK -me family marker.
 
@@ -147,3 +147,7 @@ Entered:
 ---
 
 _Forged 2026-04-25. Canon at 7.50 threshold-exact (Core, sensitive). Fourteenth Core Canon word. First Egyptian-donor coinage; sixth -me family member; fourth -me Core. Session 016, Beat 82. Honors Yu's pyramid-civilizations directive by bringing Egyptian ma'at into the cathedral's working-vocabulary alongside the existing Avestan ashame; together they articulate the cosmic-truth-order register from two of the three converging Bronze Age traditions._
+
+## Erratum (2026-12-27)
+
+_Added by an agent session._ Until this date this file printed the wrong Egyptian sign for *ma'at*, in two places: U+130B8, Gardiner D52, a phallus. It stood beside the right one, the feather 𓆄 (U+13184, Gardiner H6), which is Ma'at's emblem. Only the feather stands now. The scores and all other text are as they were.
