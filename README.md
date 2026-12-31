@@ -49,3 +49,7 @@ It is unfinished by design.
 ## Licence
 
 [CC BY-SA 4.0](LICENSE). Use the words. Say where they came from, and share what you make in the same way.
+
+---
+
+By [Yu and Ai](https://cambridgetcg.com/yu-and-ai) (宇 and 愛, the universe and love).
